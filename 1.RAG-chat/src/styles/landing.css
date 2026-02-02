@@ -1,0 +1,150 @@
+/* Claymorphism Utilities */
+
+.clay-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Floating Clean Shapes Background */
+.clay-container::before {
+  content: '';
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 50vw;
+  height: 50vw;
+  background: #4ECDC4;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.2;
+  z-index: 0;
+  animation: float 10s infinite ease-in-out;
+}
+
+.clay-container::after {
+  content: '';
+  position: absolute;
+  bottom: -10%;
+  right: -10%;
+  width: 50vw;
+  height: 50vw;
+  background: #FF6B6B;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.2;
+  z-index: 0;
+  animation: float 15s infinite ease-in-out reverse;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(20px, 40px); }
+}
+
+.hero-section {
+  text-align: center;
+  z-index: 1;
+  max-width: 800px;
+  margin-bottom: 3rem;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #2d3436;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.hero-title span {
+  color: var(--primary);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: #636e72;
+  margin-bottom: 2rem;
+}
+
+/* Clay Cards grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  z-index: 1;
+}
+
+.clay-card {
+  background: #fff;
+  border-radius: 30px;
+  padding: 2.5rem;
+  position: relative;
+  transition: transform 0.3s ease;
+  
+  /* Claymorphism Effect */
+  box-shadow: 
+    35px 35px 68px 0px rgba(145, 192, 255, 0.2), 
+    inset -8px -8px 16px 0px rgba(145, 192, 255, 0.2), 
+    inset 0px 11px 28px 0px rgb(255, 255, 255);
+}
+
+.clay-card:hover {
+  transform: translateY(-10px);
+}
+
+.clay-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: var(--foreground);
+}
+
+.clay-card p {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+}
+
+.clay-button {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  background-color: var(--primary);
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  
+  /* Clay Button */
+  box-shadow: 
+    16px 16px 32px 0px rgba(255, 107, 107, 0.3),
+    inset -4px -4px 8px 0px rgba(212, 59, 59, 0.2),
+    inset 4px 4px 8px 0px rgba(255, 255, 255, 0.4);
+    
+  transition: all 0.2s ease;
+}
+
+.clay-button:hover {
+  transform: scale(1.05);
+  box-shadow: 
+    8px 8px 16px 0px rgba(255, 107, 107, 0.3),
+    inset -4px -4px 8px 0px rgba(212, 59, 59, 0.2),
+    inset 4px 4px 8px 0px rgba(255, 255, 255, 0.4);
+}
+
+.clay-button:active {
+  transform: scale(0.95);
+}
+
+/* Feature Colors */
+.clay-card.blue { border-bottom: 5px solid var(--secondary); }
+.clay-card.yellow { border-bottom: 5px solid var(--accent); }
+.clay-card.red { border-bottom: 5px solid var(--primary); }

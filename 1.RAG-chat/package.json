@@ -1,0 +1,35 @@
+{
+  "name": "rag-chat",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@langchain/community": "^1.1.10",
+    "@langchain/core": "^1.1.18",
+    "@langchain/openai": "^1.2.4",
+    "@supabase/supabase-js": "^2.93.3",
+    "ai": "^3.4.0",
+    "clsx": "^2.1.1",
+    "d3-dsv": "^2.0.0",
+    "langchain": "^1.2.16",
+    "lucide-react": "^0.563.0",
+    "next": "16.1.6",
+    "pdf-parse": "^1.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "typescript": "^5"
+  }
+}
